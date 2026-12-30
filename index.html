@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bus Booking App</title>
+  </head>
+  <body>
+    <h1>Bus Booking App</h1>
+    <label for="filter">Filter:</label>
+    <select name="" id="filter">
+      <option value="">All</option>
+      <option value="">Bus1</option>
+      <option value="">Bus2</option>
+      <option value="">Bus3</option>
+      <option value="">Bus4</option>
+    </select>
+    <form onsubmit="handleOnSubmit(event)">
+      <label for="name">Name:</label>
+      <input type="text" id="name" />
+      <label for="email">Email:</label>
+      <input type="text" id="email" />
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" />
+      <label for="car">Car Number:</label>
+      <select id="car">
+        <option value="">Bus1</option>
+        <option value="">Bus2</option>
+        <option value="">Bus3</option>
+        <option value="">Bus4</option>
+      </select>
+      <button type="submit">Book</button>
+    </form>
+    <ul></ul>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.23.0/axios.min.js.map"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
